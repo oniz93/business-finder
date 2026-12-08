@@ -11,7 +11,11 @@ return [
     |
     */
 
-    'enable' => true,
+    // 2026-12-08: forum frontend preset (blade-tailwind) was never installed and its
+    // Vite assets are absent from public/build/manifest.json, so /forum 500s on every
+    // request (View [category.index] not found). Disabled until the preset is installed
+    // and built; re-enable and run: php artisan forum:preset-install blade-tailwind && npm run build
+    'enable' => false,
 
     /*
     |--------------------------------------------------------------------------
