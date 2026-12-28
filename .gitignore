@@ -228,3 +228,4 @@ web/supervisord.pid
 models
 py_pipeline/checkpoint
 rust/checkpoint
+tests/data_typesafe
