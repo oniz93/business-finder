@@ -52,6 +52,7 @@ pub fn process_subreddit(
     let total_mem = sys.total_memory();
     let memory_limit = (total_mem as f64 * 0.9) as u64;
     let memory_limit_gb = memory_limit as f64 / 1024.0 / 1024.0 / 1024.0;
+    let _ = memory_limit_gb;
 
     // info!("  System memory: {} bytes. Setting DuckDB memory limit to {:.2} GB", total_mem, memory_limit_gb);
 
